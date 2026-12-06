@@ -8,6 +8,7 @@
     - mídia final, `-capa.png` quando é vídeo e `AAAA-MM-DD-tema.txt` com a legenda e as hashtags;
     - `-story.png` + `-story.txt` com as instruções dos adesivos de enquete e de link.
   - Material antigo fica na subpasta `Arquivo`.
+  - IDs no Drive: pasta `1x3jw5pNE49Z6NAup1pYFONe5iO4BEjSV` · subpasta Arquivo `1wwPihEjfIO3Qn0WY09rr7rK1WYyXY9QS`.
   - **GitHub `social/AAAA-MM-DD-tema/`** (arquivo permanente): vídeo, capa, versão estática 4:5 e legenda `.txt`.
 - **Fonte de cada vídeo:** `social/_fonte/motor/` (veja o LEIA-ME de lá). Os roteiros ficam em `_fonte/motor/posts/AAAA-MM-DD-tema.js`.
 
