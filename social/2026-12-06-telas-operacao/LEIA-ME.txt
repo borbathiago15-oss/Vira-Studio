@@ -1,0 +1,2 @@
+Folha de contato das 6 telas do módulo de operação (Geral, TV, Expedição, Produtividade, Recebimento, Devoluções), em estilo VIRA e com dados fictícios.
+Os PNGs individuais em alta resolução se perderam quando o espaço de trabalho foi reiniciado. Para recriá-los, é preciso rodar de novo o ambiente de homologação do sistema.

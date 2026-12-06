@@ -1,0 +1,60 @@
+# Índice de postagens · VIRA Studio (@virastudiobr)
+
+## Fluxo (desde 06/12/2026)
+- Quem publica é o **Muse**. O Metricool saiu do fluxo e não recebe mais agendamentos.
+- Todo dia sai **1 post pronto**, seguindo o calendário abaixo.
+- Cada post entra em duas pastas:
+  - **Google Drive "VIRA Studio - Posts prontos"**: mídia final, `-capa.png` quando é vídeo e `AAAA-MM-DD-tema.txt` com a legenda e as hashtags.
+  - **GitHub `social/AAAA-MM-DD-tema/`** (arquivo permanente): vídeo, capa, versão estática 4:5 e legenda `.txt`.
+- **Fonte de cada vídeo:** `social/_fonte/motor/` (veja o LEIA-ME de lá). Os roteiros ficam em `_fonte/motor/posts/AAAA-MM-DD-tema.js`.
+
+## Regras de conteúdo
+- **Visual Fase Clara:**
+  - fundo #F7F7F7, texto #050505 e dourado #DDAA35 só como marca-texto;
+  - Reel 9:16 sem narração, de 12 a 16 s;
+  - termina no cartão preto "Diagnóstico gratuito · Link na bio".
+- **CTA:** diagnóstico gratuito em virastudio.uk/diagnostico (link na bio) ou "comente CHECKLIST".
+- **Telas de sistema:** só com dados de exemplo; nunca o nome Trino nem números reais. Número inventado leva a etiqueta "valores ilustrativos".
+- **Comparações (ex.: Power BI):** só afirmações verificáveis. Não prometer custo zero nem ausência de licença.
+- **Sites de clientes:** ocultar a faixa com logos de clientes.
+- **Pilares:** Seg = Dor · Ter = Sistema em ação · Qua = IA na prática · Qui = TBT · Sex = Conversão · Sáb/Dom = story ou post leve de bastidor/marca.
+
+## Postagens arquivadas
+
+| Data | Pasta | Pilar | Tema | Formato | Status |
+|---|---|---|---|---|---|
+| 21/11 | 2026-11-21-produtividade-ao-vivo | Sistema | Quem mais produziu hoje? (painel de produtividade) | Reel | a confirmar |
+| 22/11 | 2026-11-22-domingo-resultados | Dor | Domingo 13h e a cabeça na apresentação de resultados | Reel | a confirmar |
+| 23/11 | 2026-11-23-a-conta | Dor | A conta que ninguém faz (R$ 9.600/ano, ilustrativo) | Reel | publicado (instagram.com/reel/DgFqWSZDNc7) |
+| 26/11 | 2026-11-26-tbt-wr-mobilidade | TBT | Site WR Mobilidade | Reel | falhou no Metricool (limite da conta), não publicado |
+| 01/12 | 2026-12-01-power-bi-sla | Sistema | Você ainda paga Power BI? (SLA contratual) | Reel | a confirmar |
+| 02/12 | 2026-12-02-hoje-x-vira | Conversão | Hoje × com a VIRA (estilo Pipefy) | Reel + estático 4:5 | postagem manual (a confirmar) |
+| 06/12 | 2026-12-06-telas-operacao | Banco | 6 telas do módulo de operação (só a folha de contato) | Imagem | banco de imagens |
+| 06/12 | 2026-12-06-stories-diagnostico | Stories | 3 stories com a foto do Thiago | Story | banco |
+| 07/12 | 2026-12-07-margem-nao-veio | Dor | Fechou o mês e a margem não veio | Reel + estático 4:5 | pronto no Drive |
+
+Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
+
+## Calendário (próximos)
+
+| Data | Dia | Pilar | Tema | Status |
+|---|---|---|---|---|
+| 07/12 | Seg | Dor | Fechou o mês e a margem não veio | pronto |
+| 08/12 | Ter | Sistema | Dashboard Financeiro | |
+| 09/12 | Qua | IA | Analista IA: o sistema que explica o resultado | |
+| 10/12 | Qui | TBT | Site Thaís Lucena | |
+| 11/12 | Sex | Conversão | Antes × Depois da operação | |
+| 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo | |
+| 15/12 | Ter | Sistema | Passagem de Turno | |
+| 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | |
+| 17/12 | Qui | TBT | Sistema Facilities (limpeza e portaria). Depende das telas; sem elas, usar o TBT da Camila Luz | |
+| 18/12 | Sex | Conversão | Agenda de diagnósticos de janeiro aberta | |
+| 21/12 | Seg | Marca | O que a VIRA construiu em 2026 (só entregas reais) | |
+| 22/12 | Ter | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo | |
+| 23/12 | Qua | Marca | Mensagem de fim de ano | |
+| 24/12 | Qui | TBT | Site Camila Luz Arquitetura | |
+| 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | |
+| 29/12 | Ter | Sistema | Torre de Comando | |
+| 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | |
+
+**Sem post:** 25/12 e 31/12. No fim de semana sai story ou post leve, como o reaproveitamento dos Reels que falharam.

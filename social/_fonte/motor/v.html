@@ -1,0 +1,111 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Motor de Reels VIRA · Fase Clara. Uso: v.html?p=AAAA-MM-DD-tema[&f=feed][&t=segundos] -->
+<style>
+@font-face{font-family:M;font-weight:500;src:url(fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(fonts/montserrat-latin-ext-500-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:M;font-weight:600;src:url(fonts/montserrat-latin-ext-600-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:M;font-weight:700;src:url(fonts/montserrat-latin-ext-700-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:M;font-weight:800;src:url(fonts/montserrat-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc}
+#v{width:1080px;height:1920px;background:#F7F7F7;font-family:M,sans-serif;color:#050505;position:relative;overflow:hidden}
+.feed #v{height:1350px}
+.arc{position:absolute;width:900px;height:900px;border-radius:50%;border:2px solid rgba(221,170,53,.35);right:-330px;top:-520px}
+.hdr{position:absolute;left:80px;right:80px;top:90px;display:flex;justify-content:space-between;align-items:center}
+.feed .hdr{top:60px}
+.brand{display:flex;align-items:center;gap:16px;font-weight:700;font-size:26px;letter-spacing:6px}
+.brand img{height:44px}
+.brand span{position:relative}
+.brand span:after{content:"";position:absolute;left:0;bottom:-16px;width:70px;height:4px;background:#DDAA35}
+.tag{font-weight:600;font-size:23px;letter-spacing:6px;color:#777}
+.ftr{position:absolute;left:80px;right:80px;bottom:110px;display:flex;justify-content:space-between;font-weight:600;font-size:23px;color:#777}
+.feed .ftr{bottom:50px}
+.scr{position:absolute;left:80px;right:80px;top:460px}
+.e{will-change:opacity,transform}
+.kick{font-weight:700;font-size:26px;letter-spacing:6px;display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.kick:before{content:"";width:16px;height:16px;background:#DDAA35;border-radius:3px}
+.hook{font-weight:700;font-size:96px;line-height:1.08;letter-spacing:-2px}
+.h2{font-weight:700;font-size:66px;line-height:1.12;letter-spacing:-1px;margin-bottom:50px}
+.hl{background:linear-gradient(transparent 60%,#DDAA35 60%,#DDAA35 92%,transparent 92%);background-repeat:no-repeat;background-size:var(--w,0%) 100%}
+.row{display:flex;justify-content:space-between;align-items:center;border-top:2px solid #dcdcdc;padding:34px 0;font-weight:600;font-size:44px;gap:30px}
+.row:last-child{border-bottom:2px solid #dcdcdc}
+.mk{flex:none;min-width:62px;height:62px;padding:0 14px;border-radius:12px;background:#DDAA35;color:#050505;font-weight:800;font-size:36px;display:flex;align-items:center;justify-content:center}
+.bar{margin-top:44px}
+.bar .l{display:flex;justify-content:space-between;font-weight:600;font-size:36px;margin-bottom:16px}
+.bar .l b{font-weight:800;font-size:52px}
+.track{height:74px;border-radius:14px;background:#e7e7e7;overflow:hidden}
+.fill{height:100%;border-radius:14px;background:#050505}
+.bar.g .fill{background:#DDAA35}
+.gap{margin-top:46px;display:inline-flex;align-items:center;gap:18px;background:#050505;color:#fff;border-radius:16px;padding:22px 30px;font-weight:700;font-size:38px}
+.gap b{color:#DDAA35}
+.note{margin-top:30px;font-weight:500;font-size:24px;color:#888}
+.say{font-weight:700;font-size:80px;line-height:1.12;letter-spacing:-1.5px}
+.say2{font-weight:600;font-size:46px;line-height:1.35;color:#555;margin-top:44px}
+.img{margin-top:10px;border:14px solid #050505;border-radius:28px;overflow:hidden;background:#050505}
+.img img{display:block;width:100%}
+.cap{font-weight:500;font-size:24px;color:#888;margin-top:20px}
+.end{background:#050505;border-radius:32px;padding:64px 60px;color:#fff}
+.end .s{color:#DDAA35;font-weight:700;font-size:26px;letter-spacing:6px}
+.end .t{font-weight:700;font-size:70px;line-height:1.1;margin-top:26px}
+.end .b{display:inline-block;margin-top:44px;background:#DDAA35;color:#050505;font-weight:800;font-size:42px;padding:24px 40px;border-radius:16px}
+/* feed (estático 4:5) */
+.feed .scr{top:190px}
+.feed .hook{font-size:74px}
+.feed .row{font-size:36px;padding:24px 0}
+.feed .mk{min-width:52px;height:52px;font-size:30px}
+.feed .end{margin-top:46px;padding:36px 44px;display:flex;justify-content:space-between;align-items:center}
+.feed .end .t{font-size:42px;margin-top:10px}
+.feed .end .b{margin-top:0;font-size:32px;padding:20px 30px}
+</style></head><body>
+<div id="v"><div class="arc"></div>
+<div class="hdr"><div class="brand"><img src="v.png"><span>VIRA STUDIO</span></div><div class="tag" id="tag"></div></div>
+<div id="stage"></div>
+<div class="ftr"><div>Sistemas, automações e IA</div><div>@virastudiobr</div></div>
+</div>
+<script>
+const Q=new URLSearchParams(location.search), FEED=Q.get('f')==='feed';
+if(FEED)document.body.classList.add('feed');
+const hl=s=>s.replace(/\[(.+?)\]/g,'<span class="hl">$1</span>');
+function block(s){ // devolve lista de html de elementos que entram em sequência
+ switch(s.t){
+ case 'hook': return [(s.kicker?`<div class="kick">${s.kicker}</div>`:'')+`<div class="hook">${hl(s.h)}</div>`];
+ case 'list': return [`<div class="h2">${hl(s.h)}</div>`,...s.items.map(i=>`<div class="row"><span>${i}</span><span class="mk">${s.mark||'?'}</span></div>`)];
+ case 'bars': return [`<div class="h2">${hl(s.h)}</div>`,...s.bars.map((b,k)=>`<div class="bar ${k?'g':''}"><div class="l"><span>${b.l}</span><b>${b.txt||b.v}</b></div><div class="track"><div class="fill" data-v="${b.v/(s.max||Math.max(...s.bars.map(x=>x.v)))*100}"></div></div></div>`),...(s.gap?[`<div class="gap">${s.gap}</div>`]:[]),...(s.note?[`<div class="note">${s.note}</div>`]:[])];
+ case 'say': return [`<div class="say">${hl(s.h)}</div>`,...(s.sub?[`<div class="say2">${s.sub}</div>`]:[])];
+ case 'img': return [`<div class="h2">${hl(s.h)}</div>`,`<div class="img"><img src="${s.src}"></div>`+(s.cap?`<div class="cap">${s.cap}</div>`:'')];
+ case 'end': return [`<div class="end"><div><div class="s">${s.s||'SEM CUSTO · 20 MINUTOS'}</div><div class="t">${s.h||'Diagnóstico gratuito<br>da sua operação'}</div></div><div class="b">${s.b||'Link na bio ↑'}</div></div>`];
+ }}
+let P,T=[],D=0;
+function build(){
+ document.getElementById('tag').textContent=P.tag||'';
+ const st=document.getElementById('stage');
+ if(FEED){ // composição estática: gancho + lista/barras + chamada
+  const parts=[];const hk=P.screens.find(s=>s.t==='hook');
+  parts.push(...block(hk));
+  const mid=P.screens.find(s=>s.t==='list')||P.screens.find(s=>s.t==='bars');
+  if(mid){const b=block(mid);b[0]='<div style="height:50px"></div>';parts.push(...b)}
+  parts.push(...block(P.screens.find(s=>s.t==='end')||{t:'end'}));
+  st.innerHTML=`<div class="scr">${parts.join('')}</div>`;
+  st.querySelectorAll('.hl').forEach(e=>e.style.setProperty('--w','100%'));
+  st.querySelectorAll('.fill').forEach(e=>e.style.width=e.dataset.v+'%');
+  return}
+ let t0=0;
+ P.screens.forEach((s,i)=>{const d=document.createElement('div');d.className='scr';d.innerHTML=block(s).map(h=>`<div class="e">${h}</div>`).join('');
+  st.appendChild(d);T.push({el:d,a:t0,b:t0+s.d,last:i===P.screens.length-1});t0+=s.d});
+ D=t0;
+ T.forEach(S=>{S.el.style.display='block';const h=S.el.offsetHeight;S.el.style.top=Math.max(380,(1920-h)/2-40)+'px'});
+}
+const cl=x=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-cl(x),3);
+function render(t){
+ T.forEach(S=>{const on=t>=S.a-.01&&(S.last||t<S.b);S.el.style.display=on?'block':'none';if(!on)return;
+  const out=S.last?1:1-ease((t-(S.b-.3))/.3);
+  S.el.querySelectorAll('.e').forEach((e,k)=>{const p=ease((t-S.a-.1-k*.32)/.45);e.style.opacity=p*out;e.style.transform=`translateY(${(1-p)*36}px)`;
+   e.querySelectorAll('.hl').forEach(h=>h.style.setProperty('--w',ease((t-S.a-.1-k*.32-.55)/.5)*100+'%'));
+   e.querySelectorAll('.fill').forEach(f=>f.style.width=ease((t-S.a-.1-k*.32-.2)/.8)*f.dataset.v+'%');})});
+}
+const s=document.createElement('script');s.src=`posts/${Q.get('p')}.js`;
+s.onload=()=>{P=POST;build();if(!FEED)render(+(Q.get('t')||0));window.READY=1};document.body.appendChild(s);
+</script></body></html>
