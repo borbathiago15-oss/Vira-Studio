@@ -2,9 +2,12 @@
 
 ## Fluxo (desde 06/12/2026)
 - Quem publica é o **Muse**. O Metricool saiu do fluxo e não recebe mais agendamentos.
-- Todo dia sai **1 post pronto**, seguindo o calendário abaixo.
+- Todo dia sai **1 post pronto** e **1 story**, seguindo o calendário abaixo.
 - Cada post entra em duas pastas:
-  - **Google Drive "VIRA Studio - Posts prontos"**: mídia final, `-capa.png` quando é vídeo e `AAAA-MM-DD-tema.txt` com a legenda e as hashtags.
+  - **Google Drive "VIRA Studio - Posts prontos"**:
+    - mídia final, `-capa.png` quando é vídeo e `AAAA-MM-DD-tema.txt` com a legenda e as hashtags;
+    - `-story.png` + `-story.txt` com as instruções dos adesivos de enquete e de link.
+  - Material antigo fica na subpasta `Arquivo`.
   - **GitHub `social/AAAA-MM-DD-tema/`** (arquivo permanente): vídeo, capa, versão estática 4:5 e legenda `.txt`.
 - **Fonte de cada vídeo:** `social/_fonte/motor/` (veja o LEIA-ME de lá). Os roteiros ficam em `_fonte/motor/posts/AAAA-MM-DD-tema.js`.
 
@@ -13,7 +16,10 @@
   - fundo #F7F7F7, texto #050505 e dourado #DDAA35 só como marca-texto;
   - Reel 9:16 sem narração, de 12 a 16 s;
   - termina no cartão preto "Diagnóstico gratuito · Link na bio".
-- **CTA:** diagnóstico gratuito em virastudio.uk/diagnostico (link na bio) ou "comente CHECKLIST".
+- **CTA (desde 07/12):** toda legenda termina com **"Comente DIAGNÓSTICO e receba o mapa do que digitalizar primeiro."** Nada de "mande direct".
+- **Fim do post:** sempre um motivo para comentar ou salvar. Pode ser uma pergunta direta ao leitor (no cartão final do vídeo e na legenda, logo antes do CTA) ou um checklist para guardar.
+- **Ordem da legenda:** texto → hashtags → pergunta → CTA (o CTA é a última linha).
+- **Story diário:** enquete ou pergunta sobre o tema do dia, com adesivo de link para virastudio.uk/diagnostico.
 - **Telas de sistema:** só com dados de exemplo; nunca o nome Trino nem números reais. Número inventado leva a etiqueta "valores ilustrativos".
 - **Comparações (ex.: Power BI):** só afirmações verificáveis. Não prometer custo zero nem ausência de licença.
 - **Sites de clientes:** ocultar a faixa com logos de clientes.
@@ -31,7 +37,8 @@
 | 02/12 | 2026-12-02-hoje-x-vira | Conversão | Hoje × com a VIRA (estilo Pipefy) | Reel + estático 4:5 | postagem manual (a confirmar) |
 | 06/12 | 2026-12-06-telas-operacao | Banco | 6 telas do módulo de operação (só a folha de contato) | Imagem | banco de imagens |
 | 06/12 | 2026-12-06-stories-diagnostico | Stories | 3 stories com a foto do Thiago | Story | banco |
-| 07/12 | 2026-12-07-margem-nao-veio | Dor | Fechou o mês e a margem não veio | Reel + estático 4:5 | pronto no Drive |
+| 06/12 | 2026-12-06-fixado-oferta-diagnostico | Fixado | Oferta do diagnóstico, para fixar no topo do perfil (sem resultado de cliente, que falta) | Estático 4:5 + Reel + story | pronto no Drive |
+| 07/12 | 2026-12-07-margem-nao-veio | Dor | Fechou o mês e a margem não veio | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 

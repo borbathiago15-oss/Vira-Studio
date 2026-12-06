@@ -48,17 +48,23 @@ body{background:#ccc}
 .img img{display:block;width:100%}
 .cap{font-weight:500;font-size:24px;color:#888;margin-top:20px}
 .end{background:#050505;border-radius:32px;padding:64px 60px;color:#fff}
+.q{font-weight:700;font-size:58px;line-height:1.15;letter-spacing:-1px;margin-bottom:60px}
 .end .s{color:#DDAA35;font-weight:700;font-size:26px;letter-spacing:6px}
 .end .t{font-weight:700;font-size:70px;line-height:1.1;margin-top:26px}
 .end .b{display:inline-block;margin-top:44px;background:#DDAA35;color:#050505;font-weight:800;font-size:42px;padding:24px 40px;border-radius:16px}
+.poll{margin-top:70px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.poll div{border:3px dashed #c9c9c9;border-radius:24px;padding:40px 20px;text-align:center;font-weight:700;font-size:40px;color:#888}
+.lnk{margin-top:70px;display:inline-block;background:#050505;color:#DDAA35;font-weight:700;font-size:36px;padding:26px 36px;border-radius:18px}
 /* feed (estático 4:5) */
 .feed .scr{top:190px}
 .feed .hook{font-size:74px}
 .feed .row{font-size:36px;padding:24px 0}
 .feed .mk{min-width:52px;height:52px;font-size:30px}
-.feed .end{margin-top:46px;padding:36px 44px;display:flex;justify-content:space-between;align-items:center}
-.feed .end .t{font-size:42px;margin-top:10px}
-.feed .end .b{margin-top:0;font-size:32px;padding:20px 30px}
+.feed .end{margin-top:46px;padding:36px 44px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.feed .end .t br{display:none}
+.feed .end .t{font-size:38px;margin-top:10px;max-width:420px}
+.feed .end .b{margin-top:0;font-size:30px;padding:20px 28px;white-space:nowrap;flex:none}
+.feed .end .s{font-size:21px;letter-spacing:4px}
 </style></head><body>
 <div id="v"><div class="arc"></div>
 <div class="hdr"><div class="brand"><img src="v.png"><span>VIRA STUDIO</span></div><div class="tag" id="tag"></div></div>
@@ -66,7 +72,7 @@ body{background:#ccc}
 <div class="ftr"><div>Sistemas, automações e IA</div><div>@virastudiobr</div></div>
 </div>
 <script>
-const Q=new URLSearchParams(location.search), FEED=Q.get('f')==='feed';
+const Q=new URLSearchParams(location.search), FEED=Q.get('f')==='feed', STORY=Q.get('f')==='story';
 if(FEED)document.body.classList.add('feed');
 const hl=s=>s.replace(/\[(.+?)\]/g,'<span class="hl">$1</span>');
 function block(s){ // devolve lista de html de elementos que entram em sequência
@@ -76,12 +82,13 @@ function block(s){ // devolve lista de html de elementos que entram em sequênci
  case 'bars': return [`<div class="h2">${hl(s.h)}</div>`,...s.bars.map((b,k)=>`<div class="bar ${k?'g':''}"><div class="l"><span>${b.l}</span><b>${b.txt||b.v}</b></div><div class="track"><div class="fill" data-v="${b.v/(s.max||Math.max(...s.bars.map(x=>x.v)))*100}"></div></div></div>`),...(s.gap?[`<div class="gap">${s.gap}</div>`]:[]),...(s.note?[`<div class="note">${s.note}</div>`]:[])];
  case 'say': return [`<div class="say">${hl(s.h)}</div>`,...(s.sub?[`<div class="say2">${s.sub}</div>`]:[])];
  case 'img': return [`<div class="h2">${hl(s.h)}</div>`,`<div class="img"><img src="${s.src}"></div>`+(s.cap?`<div class="cap">${s.cap}</div>`:'')];
- case 'end': return [`<div class="end"><div><div class="s">${s.s||'SEM CUSTO · 20 MINUTOS'}</div><div class="t">${s.h||'Diagnóstico gratuito<br>da sua operação'}</div></div><div class="b">${s.b||'Link na bio ↑'}</div></div>`];
+ case 'end': return [...(s.q&&!FEED?[`<div class="q">${hl(s.q)}</div>`]:[]),`<div class="end"><div><div class="s">${s.s||'DIAGNÓSTICO GRATUITO'}</div><div class="t">${s.h||'Receba o mapa<br> do que digitalizar<br> primeiro'}</div></div><div class="b">${s.b||'Comente DIAGNÓSTICO'}</div></div>`];
  }}
 let P,T=[],D=0;
 function build(){
  document.getElementById('tag').textContent=P.tag||'';
  const st=document.getElementById('stage');
+ if(STORY){const o=P.story;if(!o)return;st.innerHTML=`<div class="scr" style="top:330px"><div class="kick">${o.kicker||'PERGUNTA DO DIA'}</div><div class="hook" style="font-size:84px">${hl(o.q)}</div>${o.opts?`<div class="poll">${o.opts.map(x=>`<div>${x}</div>`).join('')}</div>`:'<div class="poll"><div style="grid-column:1/-1">Responda aqui ↓</div></div>'}<div class="lnk">${o.link||'virastudio.uk/diagnostico'} ↗</div></div>`;st.querySelectorAll('.hl').forEach(e=>e.style.setProperty('--w','100%'));return}
  if(FEED){ // composição estática: gancho + lista/barras + chamada
   const parts=[];const hk=P.screens.find(s=>s.t==='hook');
   parts.push(...block(hk));
