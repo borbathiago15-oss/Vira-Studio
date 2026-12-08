@@ -78,7 +78,7 @@ const hl=s=>s.replace(/\[(.+?)\]/g,'<span class="hl">$1</span>');
 function block(s){ // devolve lista de html de elementos que entram em sequência
  switch(s.t){
  case 'hook': return [(s.kicker?`<div class="kick">${s.kicker}</div>`:'')+`<div class="hook">${hl(s.h)}</div>`];
- case 'list': return [`<div class="h2">${hl(s.h)}</div>`,...s.items.map(i=>`<div class="row"><span>${i}</span><span class="mk">${s.mark||'?'}</span></div>`)];
+ case 'list': return [`<div class="h2">${hl(s.h)}</div>`,...s.items.map(i=>`<div class="row"><span>${i}</span><span class="mk">${s.mark||'?'}</span></div>`),...(s.note?[`<div class="note">${s.note}</div>`]:[])];
  case 'bars': return [`<div class="h2">${hl(s.h)}</div>`,...s.bars.map((b,k)=>`<div class="bar ${k?'g':''}"><div class="l"><span>${b.l}</span><b>${b.txt||b.v}</b></div><div class="track"><div class="fill" data-v="${b.v/(s.max||Math.max(...s.bars.map(x=>x.v)))*100}"></div></div></div>`),...(s.gap?[`<div class="gap">${s.gap}</div>`]:[]),...(s.note?[`<div class="note">${s.note}</div>`]:[])];
  case 'say': return [`<div class="say">${hl(s.h)}</div>`,...(s.sub?[`<div class="say2">${s.sub}</div>`]:[])];
  case 'img': return [`<div class="h2">${hl(s.h)}</div>`,`<div class="img"><img src="${s.src}"></div>`+(s.cap?`<div class="cap">${s.cap}</div>`:'')];

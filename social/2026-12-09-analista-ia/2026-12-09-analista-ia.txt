@@ -1,0 +1,15 @@
+O painel mostra o número. A IA explica o porquê.
+
+Todo gestor já viveu isso: a margem caiu, o gráfico mostra a queda, e começa a caça ao motivo. Planilha, relatório, mensagem para três áreas diferentes. Quando a resposta chega, o mês seguinte já começou.
+
+Um analista de IA dentro do sistema muda a pergunta de lugar. Você escreve em português, "por que a margem caiu em novembro?", e a resposta vem dos dados da sua própria operação, apontando onde olhar: o contrato com hora extra acima do previsto, os turnos onde o retrabalho se concentra, o insumo que passou do teto.
+
+A IA não decide por você. Ela encurta o caminho entre o número e a pergunta certa.
+
+(Exemplo com valores ilustrativos.)
+
+#inteligenciaartificial #iaparanegocios #gestao #dashboard #sistemassobmedida
+
+Se você pudesse perguntar uma coisa para os seus números hoje, qual seria? Escreve aqui embaixo.
+
+Comente DIAGNÓSTICO e receba o mapa do que digitalizar primeiro.
