@@ -42,6 +42,7 @@
 | 07/12 | 2026-12-07-margem-nao-veio | Dor | Fechou o mês e a margem não veio | Reel + estático 4:5 + story | pronto no Drive |
 | 08/12 | 2026-12-08-dashboard-financeiro | Sistema | Dashboard Financeiro: a margem sem esperar o fechamento (tela de exemplo, valores ilustrativos) | Reel + estático 4:5 + story | pronto no Drive |
 | 09/12 | 2026-12-09-analista-ia | IA | Analista IA: o painel mostra o número, a IA explica o porquê (exemplo, valores ilustrativos) | Reel + estático 4:5 + story | pronto no Drive |
+| 10/12 | 2026-12-10-tbt-thais-lucena | TBT | Site Thaís Lucena Psicologia: acolher antes de vender (projeto real publicado, sem métricas) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -52,7 +53,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 07/12 | Seg | Dor | Fechou o mês e a margem não veio | pronto |
 | 08/12 | Ter | Sistema | Dashboard Financeiro | pronto |
 | 09/12 | Qua | IA | Analista IA: o sistema que explica o resultado || pronto |
-| 10/12 | Qui | TBT | Site Thaís Lucena | |
+| 10/12 | Qui | TBT | Site Thaís Lucena | pronto |
 | 11/12 | Sex | Conversão | Antes × Depois da operação | |
 | 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo | |
 | 15/12 | Ter | Sistema | Passagem de Turno | |
