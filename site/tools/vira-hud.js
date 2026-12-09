@@ -222,14 +222,18 @@
     Array.prototype.forEach.call(hosts, function (host) {
       host.setAttribute('data-vira-hud-on', '');
       var panel = createPanel(host, { variant: host.getAttribute('data-vira-hud') });
-      if (reduce) { panel.render(7.5, 'once'); return; }
+      // Painel nasce montado (t = 7) e segue vivo: anel, pulso, barras e varredura.
+      // Nada some nem é remontado, então a área nunca fica vazia.
+      var LIVE0 = 7;
+      if (reduce) { panel.render(LIVE0, 'once'); host.setAttribute('data-vira-hud-ready', ''); return; }
       var visible = false, start = null, raf = 0;
       function frame(now) {
         if (start === null) start = now;
-        panel.render((now - start) / 1000);
+        panel.render(LIVE0 + (now - start) / 1000, 'once');
         raf = visible ? requestAnimationFrame(frame) : 0;
       }
-      panel.render(0);
+      panel.render(LIVE0, 'once');
+      host.setAttribute('data-vira-hud-ready', '');
       if ('IntersectionObserver' in window) {
         new IntersectionObserver(function (ents) {
           visible = ents[0].isIntersecting;
