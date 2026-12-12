@@ -45,6 +45,7 @@
 | 10/12 | 2026-12-10-tbt-thais-lucena | TBT | Site Thaís Lucena Psicologia: acolher antes de vender (projeto real publicado, sem métricas) | Reel + estático 4:5 + story | pronto no Drive |
 | 11/12 | 2026-12-11-antes-depois-operacao | Conversão | Antes × Depois da operação: mesma equipe, outra rotina (comparação de processo, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 12/12 | 2026-12-12-bastidor-diagnostico | Bastidor | Os 20 minutos do diagnóstico: o que acontece na conversa (fatos da página do diagnóstico, sem números) | Reel + estático 4:5 + story | pronto no Drive |
+| 13/12 | 2026-12-13-domingo-tres-numeros | Marca | Domingo, para salvar: 3 números para saber antes de segunda (checklist, sem números; ponte para o tema de 14/12) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -58,6 +59,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 10/12 | Qui | TBT | Site Thaís Lucena | pronto |
 | 11/12 | Sex | Conversão | Antes × Depois da operação | pronto |
 | 12/12 | Sáb | Bastidor | Os 20 minutos do diagnóstico (post leve) | pronto |
+| 13/12 | Dom | Marca | Domingo: 3 números antes de segunda (post leve) | pronto |
 | 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo | |
 | 15/12 | Ter | Sistema | Passagem de Turno | |
 | 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | |
