@@ -46,6 +46,7 @@
 | 11/12 | 2026-12-11-antes-depois-operacao | Conversão | Antes × Depois da operação: mesma equipe, outra rotina (comparação de processo, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 12/12 | 2026-12-12-bastidor-diagnostico | Bastidor | Os 20 minutos do diagnóstico: o que acontece na conversa (fatos da página do diagnóstico, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 13/12 | 2026-12-13-domingo-tres-numeros | Marca | Domingo, para salvar: 3 números para saber antes de segunda (checklist, sem números; ponte para o tema de 14/12) | Reel + estático 4:5 + story | pronto no Drive |
+| 14/12 | 2026-12-14-planejamento-2027-sem-numero | Dor | Planejamento 2027 sem número vira desejo (checklist do número de hoje, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -60,7 +61,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 11/12 | Sex | Conversão | Antes × Depois da operação | pronto |
 | 12/12 | Sáb | Bastidor | Os 20 minutos do diagnóstico (post leve) | pronto |
 | 13/12 | Dom | Marca | Domingo: 3 números antes de segunda (post leve) | pronto |
-| 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo | |
+| 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo || pronto |
 | 15/12 | Ter | Sistema | Passagem de Turno | |
 | 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | |
 | 17/12 | Qui | TBT | Sistema Facilities (limpeza e portaria). Depende das telas; sem elas, usar o TBT da Camila Luz | |
