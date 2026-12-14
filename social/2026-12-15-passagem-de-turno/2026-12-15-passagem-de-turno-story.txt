@@ -1,0 +1,12 @@
+Story de 15/12 · Terça (Sistema em ação) · Passagem de Turno
+
+Imagem: 2026-12-15-passagem-de-turno-story.png
+
+Adesivo de ENQUETE (posicionar sobre as duas caixas tracejadas):
+Pergunta: Sua passagem de turno fica registrada?
+Opção 1: Fica no sistema
+Opção 2: Fica no grupo
+
+Adesivo de LINK (posicionar sobre a faixa preta "virastudio.uk/diagnostico"):
+URL: https://virastudio.uk/diagnostico
+Texto do adesivo: Diagnóstico gratuito
