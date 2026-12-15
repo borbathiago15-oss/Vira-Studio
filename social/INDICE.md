@@ -48,6 +48,7 @@
 | 13/12 | 2026-12-13-domingo-tres-numeros | Marca | Domingo, para salvar: 3 números para saber antes de segunda (checklist, sem números; ponte para o tema de 14/12) | Reel + estático 4:5 + story | pronto no Drive |
 | 14/12 | 2026-12-14-planejamento-2027-sem-numero | Dor | Planejamento 2027 sem número vira desejo (checklist do número de hoje, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 15/12 | 2026-12-15-passagem-de-turno | Sistema | Passagem de Turno: o que não foi registrado não foi passado (sem tela de sistema e sem números) | Reel + estático 4:5 + story | pronto no Drive |
+| 16/12 | 2026-12-16-onde-ia-nao-entra | IA | Onde a IA não deve entrar (ainda): processo, dado e dono antes da IA (sem tela de sistema e sem números) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -64,7 +65,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 13/12 | Dom | Marca | Domingo: 3 números antes de segunda (post leve) | pronto |
 | 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo || pronto |
 | 15/12 | Ter | Sistema | Passagem de Turno | pronto |
-| 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | |
+| 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | pronto |
 | 17/12 | Qui | TBT | Sistema Facilities (limpeza e portaria). Depende das telas; sem elas, usar o TBT da Camila Luz | |
 | 18/12 | Sex | Conversão | Agenda de diagnósticos de janeiro aberta | |
 | 21/12 | Seg | Marca | O que a VIRA construiu em 2026 (só entregas reais) | |
