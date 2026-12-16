@@ -49,6 +49,7 @@
 | 14/12 | 2026-12-14-planejamento-2027-sem-numero | Dor | Planejamento 2027 sem número vira desejo (checklist do número de hoje, sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 15/12 | 2026-12-15-passagem-de-turno | Sistema | Passagem de Turno: o que não foi registrado não foi passado (sem tela de sistema e sem números) | Reel + estático 4:5 + story | pronto no Drive |
 | 16/12 | 2026-12-16-onde-ia-nao-entra | IA | Onde a IA não deve entrar (ainda): processo, dado e dono antes da IA (sem tela de sistema e sem números) | Reel + estático 4:5 + story | pronto no Drive |
+| 17/12 | 2026-12-17-tbt-camila-luz | TBT | Site Camila Luz Arquitetura: site de arquitetura não pode ser só uma galeria (plano B, sem telas do Facilities; projeto real publicado, sem métricas) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -66,12 +67,12 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 14/12 | Seg | Dor | Planejamento 2027 sem número vira desejo || pronto |
 | 15/12 | Ter | Sistema | Passagem de Turno | pronto |
 | 16/12 | Qua | IA | Onde a IA não deve entrar (ainda) | pronto |
-| 17/12 | Qui | TBT | Sistema Facilities (limpeza e portaria). Depende das telas; sem elas, usar o TBT da Camila Luz | |
+| 17/12 | Qui | TBT | Site Camila Luz Arquitetura (plano B: as telas do Facilities não chegaram) | pronto |
 | 18/12 | Sex | Conversão | Agenda de diagnósticos de janeiro aberta | |
 | 21/12 | Seg | Marca | O que a VIRA construiu em 2026 (só entregas reais) | |
 | 22/12 | Ter | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo | |
 | 23/12 | Qua | Marca | Mensagem de fim de ano | |
-| 24/12 | Qui | TBT | Site Camila Luz Arquitetura | |
+| 24/12 | Qui | TBT | A definir: Camila Luz saiu em 17/12. Opções: Facilities (se as telas chegarem) ou o case Amanda Terra do site | |
 | 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | |
 | 29/12 | Ter | Sistema | Torre de Comando | |
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | |
