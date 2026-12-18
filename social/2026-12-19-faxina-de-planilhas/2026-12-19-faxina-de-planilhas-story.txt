@@ -1,0 +1,12 @@
+Story de 19/12 · Sábado (post leve de marca) · Faxina de planilhas
+
+Imagem: 2026-12-19-faxina-de-planilhas-story.png
+
+Adesivo de ENQUETE (posicionar sobre as duas caixas tracejadas):
+Pergunta: Você tem uma planilha "final_v3"?
+Opção 1: Tenho, e várias
+Opção 2: Aqui é uma só
+
+Adesivo de LINK (posicionar sobre a faixa preta "virastudio.uk/diagnostico"):
+URL: https://virastudio.uk/diagnostico
+Texto do adesivo: Diagnóstico gratuito
