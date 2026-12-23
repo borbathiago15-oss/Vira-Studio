@@ -56,6 +56,7 @@
 | 21/12 | 2026-12-21-o-que-a-vira-construiu | Marca | O que a VIRA construiu e já está rodando: 3 sistemas, o app NEXO e 5 sites (contagem conforme a home do site; sem métricas e sem nome de cliente de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 | 22/12 | 2026-12-22-plano-de-acao-pdca | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo (sem tela de sistema, sem números e sem cliente) | Reel + estático 4:5 + story | pronto no Drive |
 | 23/12 | 2026-12-23-mensagem-fim-de-ano | Marca | Mensagem de fim de ano: obrigado, o que a gente deseja para 2027 e convite ao descanso (sem números, sem cliente nomeado e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
+| 24/12 | 2026-12-24-tbt-amanda-terra | TBT | Site Amanda Terra Psicologia: quem procura terapia não quer ser vendido (plano B, sem telas do Facilities; projeto real publicado, fatos do case, sem métricas) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -80,7 +81,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 21/12 | Seg | Marca | O que a VIRA construiu em 2026 (só entregas reais) | pronto |
 | 22/12 | Ter | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo || pronto |
 | 23/12 | Qua | Marca | Mensagem de fim de ano | pronto |
-| 24/12 | Qui | TBT | A definir: Camila Luz saiu em 17/12. Opções: Facilities (se as telas chegarem) ou o case Amanda Terra do site | |
+| 24/12 | Qui | TBT | Site Amanda Terra Psicologia (plano B: as telas do Facilities não chegaram) | pronto |
 | 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | |
 | 29/12 | Ter | Sistema | Torre de Comando | |
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | |
