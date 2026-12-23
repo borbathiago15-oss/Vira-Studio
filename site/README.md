@@ -28,6 +28,8 @@ Todo push na branch configurada na Cloudflare (Workers Builds) publica sozinho:
 - Não alterar o tamanho de blocos `NN:T<hex>,` no `index.txt`/scripts sem recalcular — o `patch.py` mostra como.
 
 ## Atenção
+**Cache:** `/_next/static/*` é servido como imutável (1 ano). Se alterar qualquer arquivo ali, **renomeie** o arquivo (novo hash no nome) e troque a referência em todos os HTML/TXT/JS. Editar no lugar faz visitantes com cache antigo receberem JS velho com HTML novo (erro de hidratação #418).
+
 O código-fonte Next.js da versão de 20/10 não foi encontrado. `public/` foi gerado a partir do site no ar em 08/11/2026.
 Próximo passo recomendado: reconstruir o fonte Next aqui em `site/src` e trocar `public/` pelo build.
 
@@ -42,3 +44,4 @@ Próximo passo recomendado: reconstruir o fonte Next aqui em `site/src` e trocar
 - 10/11/2026 — Celular: Soluções sem chips e texto-ponte, Investimento sem a tabela repetida e com escopo recolhido em 'Ver o que está incluso', Tecnologia sem as frases genéricas (Home de 26,6 para 23,7 telas).
 - 09/12/2026 — Funil: botão 'Diagnóstico gratuito de 20 minutos' no topo (→ /diagnostico/); vitrine giratória trocada por grade com os 7 cases (capa inteira, números visíveis); painel HUD do topo nasce montado (imagem estática + animação sem remontar); barra de WhatsApp recolhe ao descer e volta ao subir; vira-v3.css em todas as páginas. Script: tools/funil.py.
 - 23/12/2026 — Novo case Montserv Engenharia (VIRA WEB): página /cases/montserv/ (clonada da WR campo a campo), cartão em /cases/ e /web/, destaque no fim da grade da Home, sitemap e llms.txt. Capas: prints do montserv.eng.br. Script: tools/add_case_montserv.py.
+- 23/12/2026 — Chunks 716 e page da Home renomeados (716-320af707c8f0e0a3.js, page-1e7246d8fe88c0a5.js) para furar o cache imutável.
