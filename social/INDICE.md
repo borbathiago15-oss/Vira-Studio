@@ -57,6 +57,7 @@
 | 22/12 | 2026-12-22-plano-de-acao-pdca | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo (sem tela de sistema, sem números e sem cliente) | Reel + estático 4:5 + story | pronto no Drive |
 | 23/12 | 2026-12-23-mensagem-fim-de-ano | Marca | Mensagem de fim de ano: obrigado, o que a gente deseja para 2027 e convite ao descanso (sem números, sem cliente nomeado e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 | 24/12 | 2026-12-24-tbt-amanda-terra | TBT | Site Amanda Terra Psicologia: quem procura terapia não quer ser vendido (plano B, sem telas do Facilities; projeto real publicado, fatos do case, sem métricas) | Reel + estático 4:5 + story | pronto no Drive |
+| 25/12 | 2026-12-25-story-natal | Story | Natal, sem post no feed: enquete "Que presente a sua operação merece em 2027?" (Menos planilha × Mais tempo livre; sem números, sem cliente e sem tela de sistema) | Story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -82,6 +83,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 22/12 | Ter | Sistema | Plano de Ação e PDCA: meta 2027 com dono e prazo || pronto |
 | 23/12 | Qua | Marca | Mensagem de fim de ano | pronto |
 | 24/12 | Qui | TBT | Site Amanda Terra Psicologia (plano B: as telas do Facilities não chegaram) | pronto |
+| 25/12 | Sex | Natal | Sem post: só story (enquete de Natal) | pronto |
 | 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | |
 | 29/12 | Ter | Sistema | Torre de Comando | |
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | |
