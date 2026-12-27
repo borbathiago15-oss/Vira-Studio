@@ -60,6 +60,7 @@
 | 25/12 | 2026-12-25-story-natal | Story | Natal, sem post no feed: enquete "Que presente a sua operação merece em 2027?" (Menos planilha × Mais tempo livre; sem números, sem cliente e sem tela de sistema) | Story | pronto no Drive |
 | 26/12 | 2026-12-26-teste-das-festas | Marca | Sábado, para salvar: o teste da semana de festas (a operação roda sem você?) em 3 perguntas; ponte para o tema de 28/12 (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 | 27/12 | 2026-12-27-domingo-tirar-da-cabeca | Marca | Domingo, para salvar: tirar da cabeça antes de 2027 (pendências, dono, primeiro item de janeiro) e descansar de verdade; ponte para o tema de 28/12 (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
+| 28/12 | 2026-12-28-erro-de-janeiro | Dor | O erro de janeiro: começar o ano sem número; na primeira semana, anotar quanto entrou, quanto saiu e o que travou a entrega, com dono e dia fixo (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -88,7 +89,7 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 25/12 | Sex | Natal | Sem post: só story (enquete de Natal) | pronto |
 | 26/12 | Sáb | Marca | O teste da semana de festas: a operação roda sem você? (post leve) | pronto |
 | 27/12 | Dom | Marca | Tirar da cabeça antes de 2027: folga de verdade (post leve) | pronto |
-| 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | |
+| 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | pronto |
 | 29/12 | Ter | Sistema | Torre de Comando | |
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | |
 
