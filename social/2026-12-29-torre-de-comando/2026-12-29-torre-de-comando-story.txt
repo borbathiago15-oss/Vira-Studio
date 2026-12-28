@@ -1,0 +1,12 @@
+Story de 29/12 · Terça (pilar Sistema em ação) · Torre de Comando: a operação inteira numa tela só
+
+Imagem: 2026-12-29-torre-de-comando-story.png
+
+Adesivo de ENQUETE (posicionar sobre as duas caixas tracejadas):
+Pergunta: Você sabe o que atrasou hoje sem precisar perguntar?
+Opção 1: Sei na hora
+Opção 2: Preciso ligar
+
+Adesivo de LINK (posicionar sobre a faixa preta "virastudio.uk/diagnostico"):
+URL: https://virastudio.uk/diagnostico
+Texto do adesivo: Diagnóstico gratuito
