@@ -1,0 +1,12 @@
+Story de 30/12 · Quarta (pilar Conversão) · Últimas vagas de diagnóstico para janeiro
+
+Imagem: 2026-12-30-ultimas-vagas-janeiro-story.png
+
+Adesivo de ENQUETE (posicionar sobre as duas caixas tracejadas):
+Pergunta: Seu diagnóstico de janeiro já está marcado?
+Opção 1: Quero marcar
+Opção 2: Ainda não
+
+Adesivo de LINK (posicionar sobre a faixa preta "virastudio.uk/diagnostico"):
+URL: https://virastudio.uk/diagnostico
+Texto do adesivo: Diagnóstico gratuito
