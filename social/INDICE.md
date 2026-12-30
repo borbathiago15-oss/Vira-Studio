@@ -63,6 +63,7 @@
 | 28/12 | 2026-12-28-erro-de-janeiro | Dor | O erro de janeiro: começar o ano sem número; na primeira semana, anotar quanto entrou, quanto saiu e o que travou a entrega, com dono e dia fixo (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 | 29/12 | 2026-12-29-torre-de-comando | Sistema | Torre de Comando: uma tela para a operação inteira, que mostra o que está fora do prazo, o dono de cada problema e o que pede decisão hoje (sem tela de sistema, sem números e sem cliente) | Reel + estático 4:5 + story | pronto no Drive |
 | 30/12 | 2026-12-30-ultimas-vagas-janeiro | Conversão | Últimas vagas de diagnóstico para janeiro: 2027 começa em dois dias e a agenda de janeiro ainda tem horário (fatos da página do diagnóstico; sem número de vagas, sem datas, sem resultados e sem cliente; disponibilidade da agenda a confirmar com o Thiago) | Reel + estático 4:5 + story | pronto no Drive |
+| 31/12 | 2026-12-31-story-reveillon | Story | Réveillon, sem post no feed: enquete "Qual a primeira mudança da sua operação em 2027?" (Sair da planilha × Número na mão; sem números, sem cliente e sem tela de sistema) | Story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -94,5 +95,6 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 28/12 | Seg | Dor | O erro de janeiro: começar o ano sem número | pronto |
 | 29/12 | Ter | Sistema | Torre de Comando | pronto |
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | pronto |
+| 31/12 | Qui | Réveillon | Sem post: só story (enquete de Ano Novo) | pronto |
 
 **Sem post:** 25/12 e 31/12. No fim de semana sai story ou post leve, como o reaproveitamento dos Reels que falharam.
