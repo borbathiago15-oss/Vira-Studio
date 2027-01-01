@@ -65,6 +65,7 @@
 | 30/12 | 2026-12-30-ultimas-vagas-janeiro | Conversão | Últimas vagas de diagnóstico para janeiro: 2027 começa em dois dias e a agenda de janeiro ainda tem horário (fatos da página do diagnóstico; sem número de vagas, sem datas, sem resultados e sem cliente; disponibilidade da agenda a confirmar com o Thiago) | Reel + estático 4:5 + story | pronto no Drive |
 | 31/12 | 2026-12-31-story-reveillon | Story | Réveillon, sem post no feed: enquete "Qual a primeira mudança da sua operação em 2027?" (Sair da planilha × Número na mão; sem números, sem cliente e sem tela de sistema) | Story | pronto no Drive |
 | 01/01 | 2027-01-01-um-processo-so | Marca | Feriado de Ano-Novo, para salvar: 2027 não precisa de 10 metas, precisa de uma mudança que saia do papel; escolher um processo só (o que vive na planilha, o dono, o dia de começar) e descansar no feriado (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
+| 02/01 | 2027-01-02-primeira-segunda-do-ano | Marca | Sábado, para salvar: segunda a equipe volta das festas; 3 perguntas para a primeira segunda (o que ficou parado, quem está com cada pendência, o que vence na semana); se para responder é preciso ligar para três pessoas, o problema é onde a informação mora (checklist, sem números, sem cliente e sem tela de sistema) | Reel + estático 4:5 + story | pronto no Drive |
 
 Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black Friday) estão em `social/reels/sem-1123/`. O de 24/11 foi publicado. Os de 25/11 e 27/11 falharam por causa do limite do Metricool e podem ser reaproveitados.
 
@@ -98,5 +99,6 @@ Fora desta tabela: os Reels de 24/11 (Cockpit) e 25/11 (IA) e o de 27/11 (Black 
 | 30/12 | Qua | Conversão | Últimas vagas de diagnóstico para janeiro | pronto |
 | 31/12 | Qui | Réveillon | Sem post: só story (enquete de Ano Novo) | pronto |
 | 01/01 | Sex | Marca | Feriado de Ano-Novo: uma mudança só para 2027 (post leve, fora do calendário) | pronto |
+| 02/01 | Sáb | Marca | A primeira segunda do ano: 3 perguntas antes de a equipe voltar (post leve, fora do calendário) | pronto |
 
 **Sem post:** 25/12 e 31/12. No fim de semana sai story ou post leve, como o reaproveitamento dos Reels que falharam.
